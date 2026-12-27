@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>Vocal Studio</string>
+<key>CFBundleDisplayName</key><string>Vocal Studio</string>
+<key>CFBundleExecutable</key><string>VocalStudio</string>
+<key>CFBundleIconFile</key><string>Vocal</string>
+<key>CFBundleIdentifier</key><string>local.sahil.VocalStudio</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleShortVersionString</key><string>1.0</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>LSMinimumSystemVersion</key><string>14.4</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>LSMultipleInstancesProhibited</key><true/>
+<key>NSMicrophoneUsageDescription</key><string>Check your selected microphone, calibrate your voice and record local takes when you ask.</string>
+<key>NSAudioCaptureUsageDescription</key><string>Route only Vocal Studio’s processed microphone output into Vocal Studio Mic for other apps.</string>
+<key>NSSpeechRecognitionUsageDescription</key><string>Transcribe a selected take on this Mac and identify spoken fillers.</string>
+<key>NSMicrophoneMode</key><true/>
+</dict></plist>
